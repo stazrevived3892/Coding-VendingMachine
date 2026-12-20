@@ -42,3 +42,12 @@ Insertion Sort, Binary Search
 • Core Concepts: Object-Oriented Programming (Classes, Encapsulation, Inheritance),
 File Handling, Dynamic Memory Management
 • IDE & Version Control: Microsoft Visual Studio 2026, Git & GitHub
+
+Project Structure
+
+- main.cpp (StoreItems.cpp) - Main Menu Loop, User Input Handling, and Program Flow
+- VendignMachine.h - Base Class Definition for Vending Machien Items
+- Item.h - Deerived child class demonstrating inheritance
+- BinaryTree.h - Binary Search Tree Implementation for ID-based operations
+- Functions.h - Helper functions (sorting, searching, purchasing, file saving, etc..)
+- GroceryItems.txt - Data file storing item names, IDs, prices, and descriptions
