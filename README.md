@@ -14,17 +14,17 @@ operations (Create, Read, Update, Delete), and customer purchasing workflows
 Key Features
 
 - Multi-Criteria Search Engine:
-	• Search by ID: Uses a custom Binary Search Tree (BinaryTree)
+	- Search by ID: Uses a custom Binary Search Tree (BinaryTree)
 	for fast tree-based item lookups.
-	• Search by Name & Price: Sorts inventory dynamically
+	- Search by Name & Price: Sorts inventory dynamically
 	using Insertion Sort (insertionSort, insertionSort_Price)
 	and locates items using Binary Search (binarySearch_Name, binarySearch_Price).
 - Full Inventory Management (CRUD):
-	• View Inventory: Displays all available items in sorted tree order (showListOrder()).
-	• Add & Edit Items: Updates item names, IDs, prices, and descriptions
+	- View Inventory: Displays all available items in sorted tree order (showListOrder()).
+	- Add & Edit Items: Updates item names, IDs, prices, and descriptions
 	while enforcing input validation (preventing duplicate IDs, duplicate prices,
 	and negative values) and synchronizing both the dynamic array and BST.
-	• Remove Items: Deletes items from the Binary Search Tree and shifts array elements
+	- Remove Items: Deletes items from the Binary Search Tree and shifts array elements
 	cleanly in memory.
 - Persistent File I/O: Reads initial stock from GroceryItems.txt
 on startup and automatically saves every addition, edit,
